@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tool Maintenance</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <div class ="mainContainer">
+    <div class="structure">
+        <!-- <div class="flex-item"> -->
+            <ul class="nav-bar" type="none">
+                <h5>Maintenance type</h5>
+                <select id="manf">
+                    <option>Select</option>
+                    <!-- <option>Preventive Maintenance</option>
+                    <option>Inspection maintenance</option>
+                    <option>Tool breakdown</option>
+                    <option>Tool Seervice</option> -->
+                </select>
+            </ul>
+        <!-- </div> -->
+
+
+        <!-- <div class="flex-item-not"> -->
+            <ul class="nav-bar" type="none">
+                <h5>Tool category</h5>
+                <select id="tl">
+                    <option>Select</option>
+                    <!-- <option>Injection mode</option>
+                    <option>Drill bit 200x300cm</option>
+                    <option>Injection mode</option> -->
+
+                </select>
+
+            </ul>
+        <!-- </div> -->      
+            <button class="button">SUBMIT</button>
+      
+
+    </div>
+    <div class="container">
+        <div class="chart-container">
+            <canvas id="myPieChart"></canvas>
+        </div>
+        <div class="card-items">          
+            <div class="items"  style="top: 10%; right:4%;">
+                <p id="SAM-1002" style="background-color:#ADD8E6;text-align:center;"> SAM-1002 <br></p>
+            </div>
+            <div class="items" style="top: 58%; right: 4%;">
+                <p id="SAM-1003" style="background-color:#F89880;text-align:center"> SAM-1003 <br></p>
+            </div>
+            <div class="items" style="top: 50%; right: 75%;">
+                <p id="DELTA-1201" style="background-color:#FAD5A5;text-align:center;">DELTA-1201<br></p>
+            </div>
+            <div class="items" style="top: 30%; left: 5%;">
+                <p id="SCHE-S210" style="background-color:#ACE1AF;text-align:center;"> SCHE-S210<br></p>
+            </div>
+            <div class="items" style="top: 34%; right: 4%;">
+                <p id="DELTA-1200" style="background-color:#FF5733;text-align:center">DELTA-1200<br></p>
+            </div>
+            <div class="items" style="top: 70%; left:5%;">
+                <p id="SAM-1001" style="background-color:#E6B0AA;text-align:center;"> SAM-1001 <br></p>
+            </div>
+            <div class="items" style="top: 10%; left: 5%;">
+                <p id="SCHE-1209" style="background-color:#D7BDE2;text-align:center;"> SCHE-1209<br></p>
+            </div>
+        </div>
+        <footer>
+            <div class="footer-left">
+                <img src="pentagon-line.png" style="width:20px; vertical-align:bottom;">&nbsp;&nbsp;Tool Maintenance
+            </div>
+            <div class="footer-right">                
+                <!-- <p style="color:white;">Apr-2024</p> -->
+            </div>
+        </footer>
+    </div>
+    </div>
+    <script src="main.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const currentDate = new Date();
+            const footerRight = document.querySelector('.footer-right');
+            footerRight.innerHTML = currentDate.toLocaleDateString('en-US', { day: 'numeric', month: 'short', year: 'numeric' });
+        });
+    </script>
+</body>
+</html>
